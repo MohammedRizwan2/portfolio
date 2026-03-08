@@ -22,16 +22,18 @@ const ModernShape = () => {
                 onPointerOut={() => setHover(false)}
             >
                 <icosahedronGeometry args={[1, 32]} />
-                {/* Liquid Black / Dark Chrome Material */}
+                {/* Minimalist Glass / Frosted Ice Material */}
                 <MeshDistortMaterial
-                    color="#000000"
-                    envMapIntensity={0}
+                    color="#e0e7ff"
+                    envMapIntensity={1}
                     clearcoat={1}
-                    clearcoatRoughness={0.1}
-                    metalness={0.9}
-                    roughness={0.1}
-                    distort={0.3}
-                    speed={1.5}
+                    clearcoatRoughness={0}
+                    metalness={0.2}
+                    roughness={0}
+                    distort={0.4}
+                    speed={2}
+                    transparent={true}
+                    opacity={0.8}
                 />
             </mesh>
         </Float>
